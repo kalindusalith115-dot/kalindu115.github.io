@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="290" viewBox="0 0 490 290" fill="none">
+  <title>Airfoil and stylized streamlines</title>
+  <defs>
+    <pattern id="guide" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path stroke="#bea678" opacity=".25" stroke-width=".65" d="M26 0H0V26"/>
+    </pattern>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path stroke="#f9c66a" stroke-width=".85" opacity=".52" d="M-1 1 1-1M0 6 6 0M5 7 7 5"/>
+    </pattern>
+    <linearGradient id="gold">
+      <stop stop-color="#daa65b" stop-opacity="0"/>
+      <stop offset=".25" stop-color="#edaf47"/>
+      <stop offset=".56" stop-color="#ffda8b"/>
+      <stop offset=".86" stop-color="#ffc35f"/>
+      <stop offset="1" stop-color="#edb556" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="wash">
+      <stop stop-color="#ffc35f" stop-opacity=".17"/>
+      <stop offset="1" stop-color="#ffc35f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fade"><stop offset=".45" stop-color="white"/><stop offset="1" stop-color="#111" stop-opacity="0"/></radialGradient>
+    <mask id="fog"><rect width="490" height="290" fill="url(#fade)"/></mask>
+  </defs>
+  <g mask="url(#fog)">
+    <rect width="490" height="290" fill="url(#guide)"/>
+    <ellipse cx="231" cy="127" rx="210" ry="105" fill="url(#wash)"/>
+  </g>
+  <g stroke="url(#gold)" stroke-width="1.15">
+    <path opacity="0.9" d="M0 146 C107 139,96 76,206 76 S365 170,490 161"/>
+    <path opacity="0.9" d="M0 137.5 C107 130.9,96 71.3,206 71.3 S365 161,490 152"/>
+    <path opacity="0.8" d="M0 129.1 C107 122.9,96 66.6,206 66.6 S365 151.9,490 142.9"/>
+    <path opacity="0.8" d="M0 120.6 C107 114.8,96 61.9,206 61.9 S365 142.9,490 133.9"/>
+    <path opacity="0.7" d="M0 112.1 C107 106.8,96 57.2,206 57.2 S365 133.8,490 124.8"/>
+    <path opacity="0.7" d="M0 103.7 C107 98.7,96 52.5,206 52.5 S365 124.8,490 115.8"/>
+    <path opacity="0.6" d="M0 95.2 C107 90.7,96 47.8,206 47.8 S365 115.8,490 106.8"/>
+    <path opacity="0.6" d="M0 86.7 C107 82.6,96 43.1,206 43.1 S365 106.7,490 97.7"/>
+    <path opacity="0.5" d="M0 78.3 C107 74.6,96 38.4,206 38.4 S365 97.7,490 88.7"/>
+    <path opacity="0.5" d="M0 69.8 C107 66.5,96 33.7,206 33.7 S365 88.6,490 79.6"/>
+    <path opacity="0.4" d="M0 61.3 C107 58.4,96 29,206 29 S365 79.6,490 70.6"/>
+    <path opacity="0.4" d="M0 52.9 C107 50.4,96 24.3,206 24.3 S365 70.6,490 61.6"/>
+    <path opacity="0.3" d="M0 44.4 C107 42.3,96 19.6,206 19.6 S365 61.5,490 52.5"/>
+    <path opacity="0.3" d="M0 35.9 C107 34.3,96 14.9,206 14.9 S365 52.5,490 43.5"/>
+    <path opacity="0.2" d="M0 27.5 C107 26.2,96 10.2,206 10.2 S365 43.4,490 34.4"/>
+    <path opacity="0.2" d="M0 19 C107 18.2,96 5.5,206 5.5 S365 34.4,490 25.4"/>
+    <path opacity="0.9" d="M0 155 C76 153,85 155,168 156 S367 177,490 169"/>
+    <path opacity="0.8" d="M0 162.7 C76 160.8,85 162.4,168 163.5 S367 186.2,490 178.2"/>
+    <path opacity="0.7" d="M0 170.4 C76 168.7,85 169.9,168 171 S367 195.4,490 187.4"/>
+    <path opacity="0.7" d="M0 178.1 C76 176.5,85 177.3,168 178.5 S367 204.6,490 196.6"/>
+    <path opacity="0.6" d="M0 185.8 C76 184.3,85 184.8,168 186.1 S367 213.7,490 205.7"/>
+    <path opacity="0.5" d="M0 193.5 C76 192.1,85 192.3,168 193.6 S367 222.9,490 214.9"/>
+    <path opacity="0.4" d="M0 201.2 C76 199.9,85 199.7,168 201.1 S367 232.1,490 224.1"/>
+    <path opacity="0.4" d="M0 208.9 C76 207.8,85 207.1,168 208.6 S367 241.3,490 233.3"/>
+    <path opacity="0.3" d="M0 216.6 C76 215.6,85 214.6,168 216.1 S367 250.5,490 242.5"/>
+    <path opacity="0.3" d="M0 224.3 C76 223.4,85 222.1,168 223.6 S367 259.7,490 251.7"/>
+    <path opacity="0.2" d="M0 232 C76 231.3,85 229.5,168 231.1 S367 268.8,490 260.8"/>
+    <path opacity="0.2" d="M0 239.7 C76 239.1,85 236.9,168 238.6 S367 278,490 270"/>
+    <path opacity="0.2" d="M0 247.4 C76 246.9,85 244.4,168 246.1 S367 287.2,490 279.2"/>
+    <path opacity="0.2" d="M0 255.1 C76 254.7,85 251.8,168 253.7 S367 296.4,490 288.4"/>
+  </g>
+  <g transform="translate(109 131) rotate(8)">
+    <path id="section" d="M0 0C1-20 35-32 92-32C153-32 218-16 287 0C185-5 153-5 91 3C53 8 0 17 0 0Z" fill="#252528" stroke="#ffcf76" stroke-width="2.1"/>
+    <path d="M0 0C1-20 35-32 92-32C153-32 218-16 287 0C185-5 153-5 91 3C53 8 0 17 0 0Z" fill="url(#hatch)"/>
+    <g stroke="#ffd584" stroke-width=".9" stroke-dasharray="5 5">
+      <path d="M-34 0H328M92-93V66"/>
+    </g>
+    <g fill="#ffdb91"><circle r="3.7"/><circle cx="92" cy="-32" r="3.7"/><circle cx="287" cy="0" r="3.7"/></g>
+  </g>
+  <g stroke="#f7c96e" stroke-width="1.2"><path d="M74 76h14m-7-7v14M337 56h14m-7-7v14M283 239h14m-7-7v14M110 208h10m-5-5v10M421 226h10m-5-5v10" opacity=".75"/></g>
+</svg>
