@@ -1,1039 +1,497 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>vCard - Personal Portfolio</title>
-
-  <!--
-    - favicon
-  -->
-  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
-
-  <!--
-    - custom css link
-  -->
-  <link rel="stylesheet" href="./assets/css/style.css">
-
-  <!--
-    - google font link
-  -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalindu Tennakoon | Aerospace Engineering at Florida Tech</title>
+  <meta name="description" content="Kalindu Tennakoon is a Ph.D. student at Florida Tech studying detonation, shock waves in solids and reduced-order models. Explore his research, presentations and CV.">
+  <meta name="author" content="Kalindu Tennakoon">
+  <meta name="theme-color" content="#111214">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Kalindu Tennakoon | Aerospace Engineering">
+  <meta property="og:description" content="Research in computational fluid dynamics, combustion and solid mechanics at Florida Institute of Technology.">
+  <meta property="og:image" content="https://kalindusalith115-dot.github.io/kalindu115.github.io/assets/images/detonation.webp">
+  <meta property="og:image:alt" content="Concept illustration of a flame front in a channel">
+  <link rel="canonical" href="https://kalindusalith115-dot.github.io/kalindu115.github.io/">
+  <link rel="icon" type="image/svg+xml" href="assets/images/mark.svg">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Kalindu Tennakoon",
+    "jobTitle": "Ph.D. Student in Aerospace Engineering",
+    "affiliation": {"@type": "CollegeOrUniversity", "name": "Florida Institute of Technology"},
+    "alumniOf": {"@type": "CollegeOrUniversity", "name": "University of Moratuwa"},
+    "knowsAbout": ["Computational fluid dynamics", "Detonation", "Solid mechanics", "Reduced-order modeling"],
+    "sameAs": ["https://www.linkedin.com/in/kalindu-salith-830ab9234", "https://github.com/kalindusalith115-dot", "https://research.fit.edu/modeling-adv-ems-lab/people/view-profile-210958-en.php"]
+  }
+  </script>
+  <script src="assets/js/script.js" defer></script>
 </head>
-
 <body>
-
-  <!--
-    - #MAIN
-  -->
-
-  <main>
-
-    <!--
-      - #SIDEBAR
-    -->
-
-    <aside class="sidebar" data-sidebar>
-
-      <div class="sidebar-info">
-
-        <figure class="avatar-box">
-          <img src="./assets/images/Kalindu_Image .jpg" alt="Kalindu" width="80">
-        </figure>
-
-        <div class="info-content">
-          <h1 class="name" title="Kalindu Tennakoon">Kalindu Tennakoon</h1>
-
-          <p class="title">PhD Student in Aerospace Engineering</p>
-        </div>
-
-        <button class="info_more-btn" data-sidebar-btn>
-          <span>Show Contacts</span>
-
-          <ion-icon name="chevron-down"></ion-icon>
-        </button>
-
-      </div>
-
-      <div class="sidebar-info_more">
-
-        <div class="separator"></div>
-
-        <ul class="contacts-list">
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="mail-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Email</p>
-
-              <a href="mailto:kalindusalith115@gmail.com" class="contact-link">kalindusalith115@gmail.com</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Phone</p>
-
-              <a href="tel:+12133522795" class="contact-link">+1 (213) 352-2795</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="calendar-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Birthday</p>
-
-              <time datetime="1999-10-21">October 21, 1999</time>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Location</p>
-
-              <address>Melbourne, Florida, USA</address>
-            </div>
-
-          </li>
-
-        </ul>
-
-        <div class="separator"></div>
-
-        <ul class="social-list">
-
-          <li class="social-item">
-            <a href="#" class="social-link">
-              <ion-icon name="logo-facebook"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="#" class="social-link">
-              <ion-icon name="logo-twitter"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="#" class="social-link">
-              <ion-icon name="logo-instagram"></ion-icon>
-            </a>
-          </li>
-
-        </ul>
-
-      </div>
-
-    </aside>
-
-
-
-
-
-    <!--
-      - #main-content
-    -->
-
-    <div class="main-content">
-
-      <!--
-        - #NAVBAR
-      -->
-
-      <nav class="navbar">
-
-        <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link>About</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Projects</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Blog</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Contact</button>
-          </li>
-
-        </ul>
-
-      </nav>
-
-
-
-
-
-      <!--
-        - #ABOUT
-      -->
-
-      <article class="about  active" data-page="about">
-
-        <header>
-          <h2 class="h2 article-title">About me</h2>
-        </header>
-
-        <section class="about-text">
-          <p>
-            I am a PhD student at the Florida Institute of Technology, with interests in research, data analysis,
-            software development, and practical tools that turn complex ideas into useful results.
-          </p>
-
-          <p>
-            This portfolio highlights my academic background, technical skills, selected projects, and writing. I enjoy
-            working across research and implementation, especially in areas where clear communication and reliable
-            systems matter.
-          </p>
-        </section>
-
-
-        <!--
-          - service
-        -->
-
-        <section class="service">
-
-          <h3 class="h3 service-title">What I'm Doing</h3>
-
-          <ul class="service-list">
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-design.svg
-                " alt="design icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Research</h4>
-
-                <p class="service-item-text">
-                  Literature reviews, experiment planning, and technical documentation for academic and applied
-                  research.
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Data Analysis</h4>
-
-                <p class="service-item-text">
-                  Cleaning, exploring, visualizing, and interpreting data to support clear decisions.
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-app.svg" alt="mobile app icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Web Development</h4>
-
-                <p class="service-item-text">
-                  Building clean, responsive websites and small tools for portfolios, projects, and research workflows.
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-photo.svg" alt="camera icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Technical Writing</h4>
-
-                <p class="service-item-text">
-                  Preparing reports, papers, summaries, and presentations that explain technical work clearly.
-                </p>
-              </div>
-
-            </li>
-
-          </ul>
-
-        </section>
-
-
-        <!--
-          - testimonials
-        -->
-
-        <section class="testimonials">
-
-          <h3 class="h3 testimonials-title">Testimonials</h3>
-
-          <ul class="testimonials-list has-scrollbar">
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Daniel lewis</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. He has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-2.png" alt="Jessica miller" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Jessica miller</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. He has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-3.png" alt="Emily evans" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Emily evans</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. He has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-4.png" alt="Henry william" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Henry william</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. He has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-          </ul>
-
-        </section>
-
-
-        <!--
-          - testimonials modal
-        -->
-
-        <div class="modal-container" data-modal-container>
-
-          <div class="overlay" data-overlay></div>
-
-          <section class="testimonials-modal">
-
-            <button class="modal-close-btn" data-modal-close-btn>
-              <ion-icon name="close-outline"></ion-icon>
-            </button>
-
-            <div class="modal-img-wrapper">
-              <figure class="modal-avatar-box">
-                <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="80" data-modal-img>
-              </figure>
-
-              <img src="./assets/images/icon-quote.svg" alt="quote icon">
-            </div>
-
-            <div class="modal-content">
-
-              <h4 class="h3 modal-title" data-modal-title>Daniel lewis</h4>
-
-              <time datetime="2021-06-14">14 June, 2021</time>
-
-              <div data-modal-text>
-                <p>
-                  Richard was hired to create a corporate identity. We were very pleased with the work done. He has a
-                  lot of experience
-                  and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                  consectetur adipiscing
-                  elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                </p>
-              </div>
-
-            </div>
-
-          </section>
-
-        </div>
-
-
-        <!--
-          - clients
-        -->
-
-        <section class="clients">
-
-          <h3 class="h3 clients-title">Clients</h3>
-
-          <ul class="clients-list has-scrollbar">
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-1-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-2-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-3-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-4-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-5-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-6-color.png" alt="client logo">
-              </a>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #RESUME
-      -->
-
-      <article class="resume" data-page="resume">
-
-        <header>
-          <h2 class="h2 article-title">Resume</h2>
-        </header>
-
-        <a href="./assets/files/Kalindu_Tennakoon_CV.pdf" target="_blank" class="form-btn">
-          <ion-icon name="document-text-outline"></ion-icon>
-          <span>View Full CV</span>
+  <a href="#main" class="skip">Skip to content</a>
+  <!-- Shared icons stay inline so the site works when opened from disk. -->
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="i-school" viewBox="0 0 24 24"><path d="M2 8 12 3l10 5-10 5L2 8Zm4 2v6q6 5 12 0v-6m4-2v8"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5m-14 5v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M4.2 1.5h15.6a2.7 2.7 0 0 1 2.7 2.7v15.6a2.7 2.7 0 0 1-2.7 2.7H4.2a2.7 2.7 0 0 1-2.7-2.7V4.2a2.7 2.7 0 0 1 2.7-2.7Zm.7 7.9V19H8V9.4H4.9Zm1.55-4.9a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 1 0 0-3.6ZM10 9.4V19h3v-5c0-3.1 3.3-3.4 3.3 0v5h3v-5.9c0-4.5-4.4-4.9-6.3-2.5V9.4Z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .95a11.12 11.12 0 0 0-3.51 21.68c.55.1.76-.24.76-.54v-2.16c-3.1.66-3.75-1.34-3.75-1.34-.5-1.26-1.23-1.6-1.23-1.6-1.01-.69.09-.67.09-.67 1.11.08 1.7 1.14 1.7 1.14.99 1.7 2.6 1.21 3.24.92.1-.72.39-1.21.71-1.49-2.47-.28-5.06-1.23-5.06-5.5 0-1.21.43-2.21 1.14-2.99-.11-.28-.49-1.41.11-2.95 0 0 .94-.3 3.06 1.14a10.85 10.85 0 0 1 5.58 0c2.13-1.44 3.06-1.14 3.06-1.14.6 1.54.22 2.67.11 2.95.72.78 1.14 1.78 1.14 2.99 0 4.28-2.59 5.21-5.07 5.49.4.35.76 1.03.76 2.08v3.13c0 .3.2.65.77.54A11.12 11.12 0 0 0 12 .95Z"/></symbol>
+    <symbol id="i-lab" viewBox="0 0 24 24"><path d="M8 3h8m-6 0v7l-6.2 9.3q-.9 1.7 1 1.7h14.4q1.9 0 1-1.7L14 10V3M7.1 14q2.3-1 5 .4t4.6.1"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3.5 12h17M14 5.5l6.5 6.5-6.5 6.5"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 21V3M5 10l7-7 7 7"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.25 2.25m11.5 11.5L20 20m0-16-2.25 2.25m-11.5 11.5L4 20"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.8 14A9.2 9.2 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M4.5 16H4q-1.5 0-1.5-2V4.5a2 2 0 0 1 2-2H14q2 0 2 1.5v.5"/></symbol>
+    <symbol id="i-flow" viewBox="0 0 24 24"><path d="M1 6h5c2.5 0 3.7-3 7.5-3s5.5 3 9.5 3M1 18h5c2.5 0 3.7 3 7.5 3s5.5-3 9.5-3M1 12h5m16 0C19 10 15 8 12 8a4 4 0 1 0 0 8c3 0 7-2 10-4Z"/></symbol>
+    <symbol id="i-fire" viewBox="0 0 24 24"><path d="M11 2Q14 7 10 11T6 8C1 14 5 22 12 22c9 0 12-12-1-20Zm1 20c-4-1-2-5 0-7 3 3 4 6 0 7Z"/></symbol>
+    <symbol id="i-solid" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7Zm0 20V12L3 7m18 0-9 5M7.5 4.5l9 5v10m0-15-9 5v10M3 12l9 5 9-5"/></symbol>
+    <symbol id="i-model" viewBox="0 0 24 24"><path d="m6 6 4 10M8 5l8 4m-3 8 4-5"/><circle cx="5" cy="5" r="3"/><circle cx="19" cy="10" r="3"/><circle cx="11" cy="19" r="3"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 2v6m10-6v6M3 11h18m-13 5h3"/></symbol>
+  </svg>
+  <div class="layout">
+    <aside class="sidebar" aria-label="Researcher profile">
+      <div class="identity">
+        <a class="portrait" href="#about" aria-label="Kalindu Tennakoon, home">
+          <img src="assets/images/kalindu-tennakoon.webp" alt="Kalindu Tennakoon" width="600" height="600" fetchpriority="high">
         </a>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
+        <div class="byline">
+          <h1>Kalindu Tennakoon</h1>
+          <p>Ph.D. Student <span aria-hidden="true">·</span> Aerospace Engineering</p>
+          <span class="affiliation">Florida Institute of Technology</span>
+        </div>
+      </div>
+      <div class="profile-details">
+        <div><svg class="icon school" aria-hidden="true"><use href="#i-school"/></svg><span>Florida Institute of Technology</span></div>
+        <div><svg class="icon pin" aria-hidden="true"><use href="#i-pin"/></svg><span>Melbourne, Florida, USA</span></div>
+        <a href="mailto:kalindusalith115@gmail.com"><svg class="icon mail" aria-hidden="true"><use href="#i-mail"/></svg><span>kalindusalith115@gmail.com</span></a>
+      </div>
+      <div class="actions">
+        <a class="primary" href="assets/files/Kalindu_Tennakoon_CV.pdf" download="Kalindu_Tennakoon_CV.pdf"><svg class="icon download" aria-hidden="true"><use href="#i-download"/></svg>Download CV</a>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/kalindu-salith-830ab9234" aria-label="LinkedIn" title="LinkedIn"><svg class="icon linkedin" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+          <a href="https://github.com/kalindusalith115-dot" aria-label="GitHub" title="GitHub"><svg class="icon github" aria-hidden="true"><use href="#i-github"/></svg></a>
+          <a href="https://research.fit.edu/modeling-adv-ems-lab/people/view-profile-210958-en.php" aria-label="Florida Tech lab profile" title="Florida Tech lab profile"><svg class="icon lab" aria-hidden="true"><use href="#i-lab"/></svg></a>
+        </div>
+      </div>
+    </aside>
+    <div class="panel">
+      <nav aria-label="Main navigation">
+        <div class="links">
+          <a href="#about">About</a>
+          <a href="#research">Research</a>
+          <a href="#publications">Publications</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <button class="theme js-only" type="button" aria-label="Use light theme" title="Use light theme"><svg class="icon sun" aria-hidden="true"><use href="#i-sun"/></svg><svg class="icon moon" aria-hidden="true"><use href="#i-moon"/></svg></button>
+      </nav>
+      <main id="main" tabindex="-1">
+        <!-- ABOUT -->
+        <section class="page" id="about" aria-labelledby="about-title">
+          <div class="intro">
+            <div>
+              <h2 id="about-title">About Me</h2>
+              <p>At <strong>Florida Tech</strong>, I study how hydrogen–oxygen flames transition to detonation in small engines. I also develop Fortran solvers to model stress waves in soft solids.</p>
+              <p>My earlier work at the University of Moratuwa combined computational fluid dynamics and schlieren imaging to study supersonic nozzles.</p>
             </div>
-
-            <h3 class="h3">Education</h3>
+            <img class="foil" src="assets/images/airfoil.svg" width="490" height="290" alt="">
           </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Doctor of Philosophy (PhD) in Aerospace Engineering</h4>
-
-              <span>Aug. 2025 - Present</span>
-
-              <p class="timeline-text">
-                Florida Institute of Technology, Melbourne, Florida, USA<br>
-                Specialization: Combustion and Propulsion<br>
-                CGPA: 4.0/4.0<br>
-                Graduate Courses: CFD, Finite Element Method Applications, Viscous Flow, Hypersonic Aerothermodynamics,
-                Numerical Methods, and Combustion Fundamentals
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Bachelor of Science in Engineering (Honors)</h4>
-
-              <span>Jan. 2020 - June 2024</span>
-
-              <p class="timeline-text">
-                University of Moratuwa, Moratuwa, Sri Lanka<br>
-                Washington Accord accredited<br>
-                Specialization: Mechanical Engineering, with a focus in Aeronautical Engineering<br>
-                Overall GPA: 3.67 - Second-Class Upper Division (87%) | Final-year CGPA: 4.1/4.20 (98%)<br>
-                Final-year research project: Designed and developed a supersonic nozzle for abrasive blasting in
-                aeronautical engineering
-              </p>
-
-            </li>
-
-          </ol>
-
-        </section>
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Experience</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Graduate Researcher</h4>
-
-              <span>2025 - Present</span>
-
-              <p class="timeline-text">
-                Working on research projects, data-driven analysis, technical writing, and experimental implementation.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Project Developer / Analyst</h4>
-
-              <span>Selected Projects</span>
-
-              <p class="timeline-text">
-                Worked on software, data analysis, and engineering projects that supported research, coursework, and
-                technical problem solving.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Technical Writer</h4>
-
-              <span>Selected Projects</span>
-
-              <p class="timeline-text">
-                Prepared reports, summaries, and presentations that communicated technical work clearly.
-              </p>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #PROJECTS
-      -->
-
-      <article class="portfolio" data-page="projects">
-
-        <header>
-          <h2 class="h2 article-title">Projects</h2>
-        </header>
-
-        <section class="projects">
-
-          <ul class="filter-list">
-
-            <li class="filter-item">
-              <button class="active" data-filter-btn>All</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Research</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Class Project</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Industrial / Competition</button>
-            </li>
-
-          </ul>
-
-          <div class="filter-select-box">
-
-            <button class="filter-select" data-select>
-
-              <div class="select-value" data-selecct-value>Select category</div>
-
-              <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
-              </div>
-
-            </button>
-
-            <ul class="select-list">
-
-              <li class="select-item">
-                <button data-select-item>All</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Research</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Class Project</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Industrial / Competition</button>
-              </li>
-
+          <section class="interests">
+            <h3>Research Interests</h3>
+            <ul>
+              <li><a href="#nozzles"><svg class="icon flow" aria-hidden="true"><use href="#i-flow"/></svg>High-speed flows</a></li>
+              <li><a href="#detonation"><svg class="icon fire" aria-hidden="true"><use href="#i-fire"/></svg>Combustion</a></li>
+              <li><a href="#solids"><svg class="icon solid" aria-hidden="true"><use href="#i-solid"/></svg>Solid mechanics</a></li>
+              <li><a href="#batteries"><svg class="icon model" aria-hidden="true"><use href="#i-model"/></svg>Reduced-order modeling</a></li>
             </ul>
-
-          </div>
-
-          <ul class="project-list">
-
-            <li class="project-item  active" data-filter-item data-category="research">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-1.jpg" alt="Supersonic Nozzle Design Study" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Supersonic Nozzle Design Study</h3>
-
-                <p class="project-category">Research</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="class project">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-2.png" alt="CFD Flow Visualization Dashboard" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">CFD Flow Visualization Dashboard</h3>
-
-                <p class="project-category">Class Project</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="research">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-3.jpg" alt="Combustion Data Analysis Toolkit" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Combustion Data Analysis Toolkit</h3>
-
-                <p class="project-category">Research</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="industrial / competition">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-4.png" alt="Academic Portfolio Website" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Academic Portfolio Website</h3>
-
-                <p class="project-category">Industrial / Competition</p>
-
-              </a>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #BLOG
-      -->
-
-      <article class="blog" data-page="blog">
-
-        <header>
-          <h2 class="h2 article-title">Blog</h2>
-        </header>
-
-        <section class="blog-posts">
-
-          <ul class="blog-posts-list">
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-1.jpg" alt="Design conferences in 2022" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Feb 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design Conferences in 2022</h3>
-
-                  <p class="blog-text">
-                    Veritatis et quasi architecto beatae vitae dicta sunt, explicabo.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-2.jpg" alt="Best fonts for every designer" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Feb 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Best Fonts for Every Designer</h3>
-
-                  <p class="blog-text">
-                    Sed ut perspiciatis, nam libero tempore, cum soluta nobis est eligendi.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-3.jpg" alt="Design digest #80" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Feb 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design Digest #80</h3>
-
-                  <p class="blog-text">
-                    Excepteur sint occaecat cupidatat no proident, quis nostrum exercitationem ullam corporis suscipit.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-4.jpg" alt="UI interactions of the week" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Feb 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">UI Interactions of the Week</h3>
-
-                  <p class="blog-text">
-                    Enim ad minim veniam, consectetur adipiscing elit, quis nostrud exercitation ullamco laboris nisi.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-5.jpg" alt="The forgotten art of spacing" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Feb 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">The Forgotten Art of Spacing</h3>
-
-                  <p class="blog-text">
-                    Maxime placeat, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-6.jpg" alt="Design digest #79" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Feb 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design Digest #79</h3>
-
-                  <p class="blog-text">
-                    Optio cumque nihil impedit uo minus quod maxime placeat, velit esse cillum.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #CONTACT
-      -->
-
-      <article class="contact" data-page="contact">
-
-        <header>
-          <h2 class="h2 article-title">Contact</h2>
-        </header>
-
-        <section class="mapbox" data-mapbox>
-          <figure>
-            <iframe
-              src="https://www.google.com/maps?q=Melbourne%2C%20FL%2C%20USA&output=embed"
-              width="400" height="300" loading="lazy"></iframe>
-          </figure>
-        </section>
-
-        <section class="contact-form">
-
-          <h3 class="h3 form-title">Contact Form</h3>
-
-          <form action="#" class="form" data-form>
-
-            <div class="input-wrapper">
-              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
-
-              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
+          </section>
+          <section>
+            <div class="section-top">
+              <h3>Featured Research</h3>
+              <a class="text-link" href="#research">View all research <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
             </div>
-
-            <textarea name="message" class="form-input" placeholder="Your message" required data-form-input></textarea>
-
-            <button class="form-btn" type="submit" disabled data-form-btn>
-              <ion-icon name="paper-plane"></ion-icon>
-              <span>Send Message</span>
-            </button>
-
-          </form>
-
+            <div class="cards">
+              <a class="card" href="#detonation">
+                <img src="assets/images/detonation.webp" width="696" height="343" alt="Concept illustration of a flame front in a channel">
+                <div><h4>Combustion in a Micro Pulse Detonation Engine</h4><svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></div>
+              </a>
+              <a class="card" href="#solids">
+                <img src="assets/images/stress.webp" width="696" height="346" alt="Concept illustration of a wave in a deformable block">
+                <div><h4>Shock-Induced Energy Transfer in Soft Solids</h4><svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></div>
+              </a>
+              <a class="card" href="#nozzles">
+                <img src="assets/images/nozzle.webp" width="696" height="337" alt="Concept illustration of a nozzle and abrasive particles">
+                <div><h4>Supersonic Nozzles for Abrasive Blasting</h4><svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></div>
+              </a>
+            </div>
+            <p class="note caption">Project images are conceptual illustrations.</p>
+          </section>
+          <section id="education">
+            <div class="section-top">
+              <h3>Education</h3>
+              <a class="text-link" href="#experience">View experience <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+            <ol class="timeline">
+              <li>
+                <div class="line"><h4>Ph.D. in Aerospace Engineering</h4><span>Aug 2025 – present</span></div>
+                <p class="where">Florida Institute of Technology · GPA 4.0/4.0</p>
+                <p>My dissertation focuses on predicting thermal runaway in lithium-ion batteries with a reduced-order model.</p>
+              </li>
+              <li>
+                <div class="line"><h4>M.Sc. in Aerospace Engineering</h4><span>Aug 2025 – present</span></div>
+                <p class="where">Florida Institute of Technology · GPA 4.0/4.0</p>
+                <p>My thesis examines the transition from deflagration to detonation in a hydrogen–oxygen mixture in a micro pulse detonation engine.</p>
+              </li>
+              <li>
+                <div class="line"><h4>B.Sc. Engineering (Hons.) in Mechanical Engineering</h4><span>Jan 2020 – Jun 2024</span></div>
+                <p class="where">University of Moratuwa · Sri Lanka</p>
+                <p>I specialized in aeronautical engineering and graduated with second-class upper division honors. My final-year project compared supersonic and subsonic nozzles for abrasive blasting.</p>
+              </li>
+            </ol>
+            <details class="coursework">
+              <summary>Graduate coursework <svg class="icon plus" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>Partial Differential Equations, Numerical Methods, Computational Fluid Dynamics, Combustion Fundamentals, Deep Learning, Hypersonic Aerothermodynamics, Viscous Flow and Applications of Finite Element Analysis.</p>
+            </details>
+          </section>
+          <a class="notice" href="#scitech"><svg class="icon calendar" aria-hidden="true"><use href="#i-calendar"/></svg><div><span class="eyebrow">Scheduled · January 2027</span><h4>AIAA SciTech Forum</h4><p>Transition to detonation in a hydrogen–oxygen mixture</p></div><svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </section>
+        <!-- RESEARCH -->
+        <section class="page" id="research" aria-labelledby="research-title">
+          <h2 id="research-title">Research</h2>
+          <p class="lead">I study wave propagation in reacting gases and deformable solids. I also develop models that use simulation data to predict combustion and battery behavior.</p>
+          <div class="study-list">
+            <article class="study" id="detonation">
+              <img src="assets/images/detonation.webp" width="696" height="343" loading="lazy" alt="Flame front inside a channel, concept illustration">
+              <div>
+                <span class="eyebrow">Propulsion · M.Sc. thesis</span>
+                <h3>Detonation in a micro pulse detonation engine</h3>
+                <p>How does a flame accelerate into a detonation in a narrow chamber? I run transient CFD simulations of hydrogen–oxygen mixtures to track this transition and examine the cellular structure of the detonation front.</p>
+                <p>I use Python and VisIt to locate the front, calculate its speed and check how the predicted wave changes as I refine the mesh.</p>
+                <div class="resources">
+                  <a href="#scitech">AIAA presentation <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                  <a href="#propulsion-paper">Manuscript <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                </div>
+              </div>
+            </article>
+            <article class="study" id="solids">
+              <img src="assets/images/stress.webp" width="696" height="346" loading="lazy" alt="Deformed mesh on a soft block, concept illustration">
+              <div>
+                <span class="eyebrow">Continuum mechanics · Florida Tech</span>
+                <h3>Shock waves in soft solids</h3>
+                <p>To study how a shock transfers energy into rubber-like materials, I develop exact elastic and approximate Riemann solvers in Fortran. I compare their stress and velocity profiles using published benchmark problems.</p>
+                <p>In a related study, I use the OPUS 3D solver to model the response of human skin to shock loading, with a rubber-like material representing the tissue.</p>
+              </div>
+            </article>
+            <article class="study" id="nozzles">
+              <img src="assets/images/nozzle.webp" width="696" height="337" loading="lazy" alt="Particles leaving a nozzle, concept illustration">
+              <div>
+                <span class="eyebrow">Multiphase flow · University of Moratuwa</span>
+                <h3>Supersonic nozzles for abrasive blasting</h3>
+                <p>I compared six nozzle configurations in ANSYS Fluent to study how converging and converging–diverging passages accelerate abrasive particles. I used analytical models and multiphase CFD, then helped design and run controlled blasting tests to evaluate surface roughening.</p>
+                <p>I built a schlieren system to visualize the flow and developed a Velostat pressure sensor to map particle impacts. I also investigated particle–shock interactions in Fortran.</p>
+                <div class="resources">
+                  <a href="#nozzle-paper">Journal manuscript <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                  <a href="#eru">ERU symposium <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                </div>
+              </div>
+            </article>
+            <article class="study" id="batteries">
+              <img src="assets/images/battery.webp" width="696" height="337" loading="lazy" alt="Layers of a cylindrical lithium-ion cell, concept illustration">
+              <div>
+                <span class="eyebrow">Thermal modeling · Ph.D. dissertation</span>
+                <h3>Predicting thermal runaway in lithium-ion batteries</h3>
+                <p>I am developing a reduced-order model that uses numerical simulations of lithium-ion batteries to predict thermal runaway. The goal is to capture the onset of rapid self-heating with fewer model variables.</p>
+              </div>
+            </article>
+            <article class="study" id="combustion-models">
+              <img src="assets/images/forecast.webp" width="696" height="348" loading="lazy" alt="Connected nodes forming two undulating surfaces, concept illustration">
+              <div>
+                <span class="eyebrow">Data-driven modeling · Ongoing</span>
+                <h3>Forecasting combustion fields</h3>
+                <p>I am developing a neural network surrogate to predict one-dimensional combustion profiles. In a second project, I use a gated recurrent unit (GRU) network to forecast how two-dimensional combustion fields evolve over time.</p>
+              </div>
+            </article>
+          </div>
+          <p class="note">Images are conceptual illustrations of the research topics.</p>
         </section>
 
-      </article>
+        <!-- PUBLICATIONS -->
+        <section class="page" id="publications" aria-labelledby="publications-title">
+          <h2 id="publications-title">Publications &amp; Presentations</h2>
+          <div class="jump-links">
+            <a href="#manuscripts">Journal manuscripts</a>
+            <a href="#talks">Presentations</a>
+            <a href="#reviewing">Reviewing</a>
+          </div>
+          <section id="manuscripts">
+            <h3>Journal Manuscripts</h3>
+            <article class="citation" id="nozzle-paper">
+              <span class="status">Under review</span>
+              <h4>Laval nozzle for pressure-type abrasive blasting: CFD–DPM analysis of particle acceleration and experimental evaluation of surface roughening</h4>
+              <p><strong>Kalindu Tennakoon</strong>, Bhanuka Bandara, N. Samaraweera and P. Henadeera</p>
+              <p><em>The International Journal of Advanced Manufacturing Technology</em></p>
+              <div class="resources"><a href="#nozzles">Research overview <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a><a href="mailto:kalindusalith115@gmail.com?subject=Inquiry%20about%20the%20Laval%20nozzle%20manuscript">Ask about this paper <svg class="icon mail" aria-hidden="true"><use href="#i-mail"/></svg></a></div>
+            </article>
+            <article class="citation" id="toluene-paper">
+              <span class="status">Under review</span>
+              <h4>Modeling Shock-Induced Densification in Liquid Toluene</h4>
+              <p>Kibaek Lee, Justin Sadler and <strong>Kalindu Tennakoon</strong></p>
+              <p><em>Shock Waves</em></p>
+              <div class="resources"><a href="mailto:kalindusalith115@gmail.com?subject=Inquiry%20about%20the%20liquid%20toluene%20manuscript">Ask about this paper <svg class="icon mail" aria-hidden="true"><use href="#i-mail"/></svg></a></div>
+            </article>
+            <article class="citation" id="propulsion-paper">
+              <span class="status secondary">In preparation</span>
+              <h4>Numerical Modeling of Detonation Propagation in a Hydrogen–Oxygen Mixture in a Micro Pulse Detonation Engine</h4>
+              <p><strong>Kalindu Tennakoon</strong> and Kibaek Lee</p>
+              <p>Intended for submission to the <em>Journal of Propulsion and Power</em></p>
+              <div class="resources"><a href="#detonation">Research overview <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a><a href="mailto:kalindusalith115@gmail.com?subject=Inquiry%20about%20the%20detonation%20manuscript">Ask about this paper <svg class="icon mail" aria-hidden="true"><use href="#i-mail"/></svg></a></div>
+            </article>
+          </section>
+          <section id="talks">
+            <h3>Conference &amp; Symposium Presentations</h3>
+            <article class="citation" id="scitech">
+              <span class="status">Scheduled · January 2027</span>
+              <h4>Numerical Modeling of Deflagration to Detonation Transition of Hydrogen–Oxygen Mixture in a Micro Pulse Detonation Engine</h4>
+              <p><strong>Kalindu Tennakoon</strong> and Kibaek Lee</p>
+              <p>AIAA SciTech Forum</p>
+              <div class="resources"><a href="#detonation">Thesis research <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+            </article>
+            <article class="citation" id="assembly-talk">
+              <span class="status past">Presented · March 2025</span>
+              <h4>Modelling of deformation during compliant part assembly using finite element method</h4>
+              <p>U. W. M. D. Dissanayaka, <strong>T. A. K. S. Tennakoon</strong> and N. D. Jayaweera</p>
+              <p>International Conference on Computational and Mathematical Modelling (ICCMM), Sri Lanka</p>
+              <div class="resources"><a href="https://archive.cmb.ac.lk/items/d4f9451d-a714-4a86-bebd-9ea7bacfb831">ICCMM proceedings, pp. 142–143 <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a><a href="#assembly">Project details <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+            </article>
+            <article class="citation" id="testing-talk">
+              <span class="status past">Presented · March 2025</span>
+              <h4>An investigation of usefulness of rapid prototyped components in accelerated life testing</h4>
+              <p><strong>T. A. K. S. Tennakoon</strong>, U. W. M. D. Dissanayake and N. D. Jayaweera</p>
+              <p>International Conference on Computational and Mathematical Modelling (ICCMM), Sri Lanka</p>
+              <div class="resources"><a href="https://archive.cmb.ac.lk/items/d4f9451d-a714-4a86-bebd-9ea7bacfb831">ICCMM proceedings, p. 184 <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a><a href="#testing">Project details <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+            </article>
+            <article class="citation" id="eru">
+              <span class="status past">Presented · December 2024</span>
+              <h4>Design and development of a supersonic nozzle for abrasive blasting</h4>
+              <p>Engineering Research Unit (ERU) Research Symposium, University of Moratuwa, Sri Lanka</p>
+              <p>The Department of Mechanical Engineering selected this work as one of its best final-year projects.</p>
+              <div class="resources"><a href="#nozzles">Research overview <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+            </article>
+          </section>
+          <section id="reviewing">
+            <h3>Technical Reviewing</h3>
+            <p>I reviewed submissions for the 2026 International Mechanical Engineering Research Symposium and the 2025 ERU Symposium at the University of Moratuwa.</p>
+          </section>
+        </section>
+        <!-- ENGINEERING PROJECTS -->
+        <section class="page" id="projects" aria-labelledby="projects-title">
+          <h2 id="projects-title">Engineering Projects</h2>
+          <p class="lead">These projects span aircraft design, mechanical testing and instrumentation. For work on detonation, shock waves and computational modeling, see <a href="#research">Research</a>.</p>
+          <div class="filters js-only" role="group" aria-label="Filter projects">
+            <button type="button" data-filter="all" aria-pressed="true">All projects</button>
+            <button type="button" data-filter="aerospace" aria-pressed="false">Aerospace</button>
+            <button type="button" data-filter="mechanics" aria-pressed="false">Mechanics</button>
+            <button type="button" data-filter="energy" aria-pressed="false">Energy</button>
+            <button type="button" data-filter="design" aria-pressed="false">Design</button>
+          </div>
+          <p class="sr-only" role="status" id="count"></p>
+          <div class="portfolio">
+            <article data-kind="aerospace" class="highlight" id="uav">
+              <div>
+                <span class="eyebrow">Team MORA Avions · 2021–2022</span>
+                <h3>VTOL aircraft design and testing</h3>
+                <p>I helped lead aerodynamics and testing for a vertical takeoff and landing UAV. I analyzed the design in XFLR5, ran flight simulations in X-Plane and assessed flight risks.</p>
+                <p>Our team placed second in the 2022 IMechE UAS Challenge.</p>
+              </div>
+              <figure>
+                <img src="assets/images/uav.webp" width="696" height="348" loading="lazy" alt="Illustration of a fixed-wing VTOL aircraft">
+                <figcaption>Concept illustration of a VTOL aircraft</figcaption>
+              </figure>
+            </article>
+            <details data-kind="mechanics" id="assembly">
+              <summary><span><span class="eyebrow">Mechanics · Jan 2023 – Jan 2024</span>Deformation during compliant part assembly</span><svg class="icon plus" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>I used finite element analysis to study how a flexible component deforms during robotic handling and compared the predictions with analytical and experimental results. In the cases we studied, the part deformed most during horizontal pickup and least during vertical assembly.</p>
+              <div class="resources"><a href="#assembly-talk">ICCMM presentation <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+            </details>
+            <details data-kind="mechanics" id="testing">
+              <summary><span><span class="eyebrow">Mechanics · Jul – Dec 2024</span>Rapid prototyping for accelerated life testing</span><svg class="icon plus" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>I tested rapidly prototyped components to assess whether they could serve as specimens in accelerated life tests.</p>
+              <div class="resources"><a href="#testing-talk">ICCMM presentation <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+            </details>
+            <details data-kind="aerospace" id="blade">
+              <summary><span><span class="eyebrow">Aerospace · Jul – Dec 2023</span>Reverse engineering a compressor blade</span><svg class="icon plus" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>I scanned an aircraft compressor blade with a FAROArm and rebuilt the geometry from the point cloud in Geomagic Design X. I then simulated the printing process using MakerBot software.</p>
+            </details>
+            <details data-kind="energy" id="calorimeter">
+              <summary><span><span class="eyebrow">Energy · Jan – Apr 2023</span>Air chiller test rig for SriLankan Airlines</span><svg class="icon plus" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>I used convective heat transfer calculations and the Component Maintenance Manual to design a calorimeter for a PN276 vertical air chiller. I modeled it in SolidWorks and simulated the internal airflow in ANSYS Fluent.</p>
+            </details>
+            <details data-kind="aerospace" id="propeller">
+              <summary><span><span class="eyebrow">Aerospace · Aug – Dec 2022</span>Aircraft propeller design</span><svg class="icon plus" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>I used blade element theory to design a propeller for a specified flight condition, built the model in SolidWorks and simulated its thrust and aerodynamic performance.</p>
+            </details>
+            <details data-kind="design" id="gearbox">
+              <summary><span><span class="eyebrow">Design · Jul – Dec 2022</span>Mobility scooter gearbox</span><svg class="icon plus" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>I reviewed existing transmissions, sized the gearbox components and modeled the assembly in Solid Edge to simulate its motion.</p>
+            </details>
+            <details data-kind="design" id="vending">
+              <summary><span><span class="eyebrow">Design · Jan – Jul 2022</span>Automated food vending machine</span><svg class="icon plus" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>I built a vending machine with Arduino controls, sensors and actuators. I also developed a mobile ordering app in MIT App Inventor.</p>
+            </details>
+            <details data-kind="design" id="whisk">
+              <summary><span><span class="eyebrow">Design · Jan – Dec 2021</span>Reverse engineering a rotary hand whisk</span><svg class="icon plus" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>I tested the materials, modeled the individual components and proposed a manufacturing process for the assembly.</p>
+            </details>
+            <details data-kind="energy" id="solar">
+              <summary><span><span class="eyebrow">Energy · Course project</span>Rooftop solar photovoltaic system</span><svg class="icon plus" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <p>I sized a rooftop photovoltaic system and assessed the feasibility of the design for the Energy Technology and Environment course.</p>
+            </details>
+          </div>
+        </section>
 
+        <!-- EXPERIENCE -->
+        <section class="page" id="experience" aria-labelledby="experience-title">
+          <h2 id="experience-title">Experience</h2>
+          <div class="jump-links">
+            <a href="#education">Education</a>
+            <a href="#positions">Research</a>
+            <a href="#teaching">Teaching</a>
+            <a href="#industry">Industry</a>
+            <a href="#skills">Skills</a>
+            <a href="#awards">Awards</a>
+            <a href="#service">Service</a>
+          </div>
+          <section id="positions">
+            <h3>Research Experience</h3>
+            <ol class="timeline">
+              <li>
+                <div class="line"><h4>Graduate Research Student</h4><span>Aug 2025 – present</span></div>
+                <p class="where">Florida Institute of Technology · Melbourne, FL</p>
+                <p>I model detonation in microscale engines, develop Riemann solvers for waves in gases and solids, and study shock loading in tissue surrogates. My dissertation focuses on reduced-order modeling of lithium-ion battery thermal runaway.</p>
+                <div class="resources"><a href="#research">Explore the studies <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a><a href="https://research.fit.edu/modeling-adv-ems-lab/people/view-profile-210958-en.php">Lab profile <svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+              </li>
+              <li>
+                <div class="line"><h4>Graduate Research Student</h4><span>Apr 2024 – Jul 2025</span></div>
+                <p class="where">Department of Mechanical Engineering · University of Moratuwa</p>
+                <p>I compared nozzle designs using analytical predictions, CFD simulations and blasting experiments. I built instruments to visualize the flow and measure the distribution of impact loads.</p>
+              </li>
+            </ol>
+          </section>
+          <section id="teaching">
+            <h3>Teaching &amp; Laboratory Experience</h3>
+            <ol class="timeline">
+              <li>
+                <div class="line"><h4>Lead Graduate Teaching Assistant</h4><span>Fall 2025 – present</span></div>
+                <p class="where">Fluid Mechanics Laboratory · Florida Institute of Technology</p>
+                <p>I lead AEE 3064 laboratory sessions and help students collect, analyze and interpret data. I troubleshoot LabVIEW and NI hardware, grade reports and prepare documentation for ABET accreditation.</p>
+              </li>
+              <li>
+                <div class="line"><h4>Laboratory Assistant</h4><span>Summer 2026</span></div>
+                <p class="where">Fluid Mechanics Laboratory · Florida Institute of Technology</p>
+                <p>I developed experiments for cylinder wake surveys, surface pressure measurements, smoke visualization and particle image velocimetry. I integrated NI myRIO hardware with LabVIEW to automate data acquisition and instrument control.</p>
+              </li>
+              <li>
+                <div class="line"><h4>Temporary Lecturer and Instructor</h4><span>Jul 2024 – Jul 2025</span></div>
+                <p class="where">University of Moratuwa · Sri Lanka</p>
+                <p>I gave lectures and led tutorials and labs in fluid dynamics, thermodynamics, aircraft propulsion, avionics, engineering drawing and manufacturing. I also helped revise course descriptions for the aeronautical and thermal sciences curricula.</p>
+              </li>
+              <li>
+                <div class="line"><h4>Visiting Lecturer</h4><span>Jan 2025 – Jul 2025</span></div>
+                <p class="where">ESOFT College of Engineering and Technology · Sri Lanka</p>
+                <p>I taught Mechanical Principles, Advanced Mechanical Principles and Computational Fluid Dynamics.</p>
+              </li>
+            </ol>
+          </section>
+          <section id="industry">
+            <h3>Industry Experience</h3>
+            <ol class="timeline">
+              <li>
+                <div class="line"><h4>Engineering Freelancer</h4><span>Jan 2022 – Jul 2025</span></div>
+                <p class="where">Fiverr</p>
+                <p>I designed and optimized TEC rotors and used finite element analysis to evaluate an adjustable exercise bench in incline and decline configurations.</p>
+              </li>
+              <li>
+                <div class="line"><h4>Trainee Aeronautical Engineer</h4><span>Jan – Jun 2023</span></div>
+                <p class="where">SriLankan Airlines · Katunayake, Sri Lanka</p>
+                <p>I trained in the Boeing 747 and Airbus A320 hangars and rotated through avionics, structures, engine, composite and nondestructive testing workshops. I also built a test rig for a vertical air chiller and learned about maintenance planning and continuing airworthiness.</p>
+                <div class="resources"><a href="#calorimeter">Air chiller project <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+              </li>
+              <li>
+                <div class="line"><h4>Trainee Bank Officer</h4><span>Jan – Aug 2019</span></div>
+                <p class="where">People’s Bank · Seeduwa, Sri Lanka</p>
+                <p>I supported branch operations and assisted with cash balancing.</p>
+              </li>
+            </ol>
+          </section>
+          <section id="skills">
+            <h3>Technical Skills</h3>
+            <dl class="rows">
+              <div><dt>Programming</dt><dd>Python, Fortran, MATLAB, C++</dd></div>
+              <div><dt>Numerical methods</dt><dd>Transient and multiphase CFD, Riemann solvers, finite element analysis, reduced-order modeling</dd></div>
+              <div><dt>Simulation</dt><dd>ANSYS Fluent, Abaqus, COMSOL Multiphysics, OPUS 3D, Simulink, FluidSIM</dd></div>
+              <div><dt>Post-processing</dt><dd>VisIt, ParaView, Python</dd></div>
+              <div><dt>Design &amp; reverse engineering</dt><dd>SolidWorks, Siemens NX, Solid Edge, AutoCAD, Fusion 360, Geomagic Design X</dd></div>
+              <div><dt>Instrumentation</dt><dd>LabVIEW, NI DAQ, myRIO, Arduino, schlieren imaging, particle image velocimetry</dd></div>
+            </dl>
+          </section>
+          <section id="awards">
+            <h3>Awards &amp; Honors</h3>
+            <dl class="rows">
+              <div><dt>December 2024</dt><dd><strong>Best final-year project selection</strong> · Department of Mechanical Engineering, University of Moratuwa. I presented the nozzle design at the ERU Research Symposium.</dd></div>
+              <div><dt>October 2024</dt><dd><strong>First place, Stream Xtreme CFD Competition</strong> · I used CFD to optimize an airfoil at the IESL Techno Exhibition.</dd></div>
+              <div><dt>Semesters 7 and 8</dt><dd><strong>Dean’s List</strong> · Faculty of Engineering, University of Moratuwa. I earned a GPA above 3.80 in each semester.</dd></div>
+              <div><dt>July 2022</dt><dd><strong>Runner-up, IMechE UAS Challenge</strong> · Team MORA Avions, international virtual aircraft design competition.</dd></div>
+              <div><dt>October 2018</dt><dd><strong>Mahapola Higher Education Merit Scholarship</strong> · Ministry of Higher Education, Sri Lanka.</dd></div>
+            </dl>
+          </section>
+          <section id="service">
+            <h3>Memberships &amp; Leadership</h3>
+            <dl class="rows">
+              <div><dt>Dec 2024 – present</dt><dd><strong>Associate Member</strong> · Institution of Mechanical Engineers (IMechE)</dd></div>
+              <div><dt>Aug 2024 – present</dt><dd><strong>Student Member</strong> · The Institution of Engineers, Sri Lanka (IESL)</dd></div>
+              <div><dt>Jan 2023 – Jul 2024</dt><dd><strong>Aeronautical Engineering Representative</strong> · I represented the Batch 19 in the Department of Mechanical Engineering at the University of Moratuwa.</dd></div>
+              <div><dt>Aug 2022 – Oct 2023</dt><dd><strong>Secretary, IMechE Student Chapter</strong> · I organized guest lectures, competitions and award ceremonies at the University of Moratuwa.</dd></div>
+              <div><dt>Aug 2020 – Jun 2023</dt><dd><strong>Member</strong> · Classical Music Society, University of Moratuwa</dd></div>
+            </dl>
+            <a class="text-link" href="#reviewing">Technical reviewing <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </section>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="page" id="contact" aria-labelledby="contact-title">
+          <h2 id="contact-title">Contact</h2>
+          <p class="lead">For research collaborations, questions about a manuscript or inquiries about my work, email me at the address below.</p>
+          <div class="email-box">
+            <a href="mailto:kalindusalith115@gmail.com" id="address"><svg class="icon mail" aria-hidden="true"><use href="#i-mail"/></svg><span>kalindusalith115@gmail.com</span></a>
+            <button class="js-only" type="button" id="copy"><svg class="icon copy" aria-hidden="true"><use href="#i-copy"/></svg>Copy email</button>
+            <span id="copy-status" role="status"></span>
+          </div>
+          <section>
+            <h3>Professional Profiles</h3>
+            <div class="directory">
+              <a href="https://research.fit.edu/modeling-adv-ems-lab/people/view-profile-210958-en.php"><svg class="icon lab" aria-hidden="true"><use href="#i-lab"/></svg><div><h4>Florida Tech</h4><p>Modeling Advanced Energetic Materials Laboratory</p></div><svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a>
+              <a href="https://www.linkedin.com/in/kalindu-salith-830ab9234"><svg class="icon linkedin" aria-hidden="true"><use href="#i-linkedin"/></svg><div><h4>LinkedIn</h4><p>Kalindu Tennakoon</p></div><svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a>
+              <a href="https://github.com/kalindusalith115-dot"><svg class="icon github" aria-hidden="true"><use href="#i-github"/></svg><div><h4>GitHub</h4><p>kalindusalith115-dot</p></div><svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></a>
+            </div>
+          </section>
+          <section>
+            <h3>Curriculum Vitae</h3>
+            <div class="resources"><a class="primary" href="assets/files/Kalindu_Tennakoon_CV.pdf" download="Kalindu_Tennakoon_CV.pdf"><svg class="icon download" aria-hidden="true"><use href="#i-download"/></svg> Download CV</a><span>PDF · 6 pages</span></div>
+          </section>
+        </section>
+      </main>
+      <footer>
+        <span>© 2026 Kalindu Tennakoon</span>
+        <a class="back-top" href="#main">Back to top <svg class="icon up" aria-hidden="true"><use href="#i-up"/></svg></a>
+      </footer>
     </div>
-
-  </main>
-
-
-
-
-
-
-  <!--
-    - custom js link
-  -->
-  <script src="./assets/js/data.js"></script>
-  <script src="./assets/js/script.js"></script>
-
-  <!--
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-
+  </div>
 </body>
-
 </html>
