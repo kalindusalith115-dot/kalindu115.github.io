@@ -139,8 +139,8 @@
         <p>
           I am a Ph.D. student in Aerospace Engineering at the
           <strong>Florida Institute of Technology</strong>. My research
-          focuses on <strong>high speed compressible flows</strong> and
-          <strong>combustion </strong>, continuum
+          focuses on high speed compressible flows,
+          combustion , continuum
           mechanics, numerical modeling, and Deep learning.
         </p>
       
@@ -188,7 +188,6 @@
                 <div><h4>Supersonic Nozzles for Abrasive Blasting</h4><svg class="icon external" aria-hidden="true"><use href="#i-external"/></svg></div>
               </a>
             </div>
-            <p class="note caption">The nozzle figure shows a CFD simulation. The other two images are conceptual illustrations.</p>
           </section>
           <section id="education">
             <div class="section-top">
@@ -204,7 +203,7 @@
               <li>
                 <div class="line"><h4>M.Sc. in Aerospace Engineering</h4><span>Aug 2025 – present</span></div>
                 <p class="where">Florida Institute of Technology · CGPA 4.0/4.0</p>
-                <p>Thesis: Deflagration to detonation in a hydrogen–oxygen mixture in a micro pulse detonation engine.</p>
+                <p>Thesis: Deflagration to detonation transition in a hydrogen–oxygen mixture in a micro pulse detonation engine.</p>
               </li>
               <li>
                 <div class="line"><h4>B.Sc. Engineering (Hons.) in Mechanical Engineering</h4><span>Jan 2020 – Jun 2024</span></div>
@@ -217,20 +216,19 @@
               <p>Partial Differential Equations, Numerical Methods, Computational Fluid Dynamics, Combustion Fundamentals, Advanced Thermodynamics, Deep Learning, Hypersonic Aerothermodynamics, Viscous Flow and Applications of Finite Element Analysis.</p>
             </details>
           </section>
-          <a class="notice" href="#scitech"><svg class="icon calendar" aria-hidden="true"><use href="#i-calendar"/></svg><div><span class="eyebrow">Scheduled · January 2027</span><h4>AIAA SciTech Forum</h4><p>Transition to detonation in a hydrogen–oxygen mixture</p></div><svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="notice" href="#scitech"><svg class="icon calendar" aria-hidden="true"><use href="#i-calendar"/></svg><div><span class="eyebrow">Scheduled · January 2027</span><h4>AIAA SciTech Forum</h4><p>Deflagration to detonation transition in a hydrogen–oxygen mixture</p></div><svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </section>
         <!-- RESEARCH -->
         <section class="page" id="research" aria-labelledby="research-title">
           <h2 id="research-title">Research</h2>
-          <p class="lead">I study wave propagation in reacting gases and deformable solids. I also develop models that use simulation data to predict combustion and battery behavior.</p>
           <div class="study-list">
             <article class="study" id="detonation">
               <img src="assets/images/detonation.webp" width="696" height="343" loading="lazy" alt="Flame front inside a channel, concept illustration">
               <div>
                 <span class="eyebrow">Propulsion · M.Sc. thesis</span>
                 <h3>Detonation in a micro pulse detonation engine</h3>
-                <p>How does a flame accelerate into a detonation in a narrow chamber? I run transient CFD simulations of hydrogen–oxygen mixtures to track this transition and examine the cellular structure of the detonation front.</p>
-                <p>I use Python and VisIt to locate the front, calculate its speed and check how the predicted wave changes as I refine the mesh.</p>
+                <p>This research investigates the deflagration to detonation transition (DDT) in hydrogen–oxygen mixtures within a confined combustion chamber through transient computational fluid dynamics (CFD) simulations. The study focuses on flame acceleration, interactions between the reaction front and the leading shock wave, and the cellular structure of propagating detonation waves.</p>
+                <p>Simulation data were post-processed using Python and VisIt to track detonation fronts and determine wave propagation speeds. Numerical predictions were compared with experimental measurements obtained through high-speed schlieren imaging.</p>
                 <div class="resources">
                   <a href="#scitech">AIAA presentation <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                   <a href="#propulsion-paper">Manuscript <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
@@ -242,8 +240,8 @@
               <div>
                 <span class="eyebrow">Continuum mechanics · Florida Tech</span>
                 <h3>Shock waves in soft solids</h3>
-                <p>To study how a shock transfers energy into rubber-like materials, I develop exact elastic and approximate Riemann solvers in Fortran. I compare their stress and velocity profiles using published benchmark problems.</p>
-                <p>In a related study, I use the OPUS 3D solver to model the response of human skin to shock loading, with a rubber-like material representing the tissue.</p>
+           <p>This research investigates shock-induced energy transfer in soft materials using the OPUS 3D solver. Numerical simulations examine the response of human skin to shock loading, with a rubber-like material serving as a surrogate for biological tissue.</p>
+            <p>The project also involves developing exact and approximate Riemann solvers in Fortran to model elastic wave propagation in soft materials. The predicted velocity and stress profiles are evaluated and compared against published benchmark solutions.</p>
               </div>
             </article>
             <article class="study" id="nozzles">
@@ -256,8 +254,8 @@
               <div>
                 <span class="eyebrow">Multiphase flow · University of Moratuwa</span>
                 <h3>Supersonic nozzles for abrasive blasting</h3>
-                <p>I compared six nozzle configurations in ANSYS Fluent to study how converging and converging–diverging passages accelerate abrasive particles. I used analytical models and multiphase CFD, then helped design and run controlled blasting tests to evaluate surface roughening.</p>
-                <p>I built a schlieren system to visualize the flow and developed a Velostat pressure sensor to map particle impacts. I also investigated particle–shock interactions in Fortran.</p>
+              <p>This study combined analytical modeling and multiphase CFD simulations in ANSYS Fluent to investigate abrasive particle acceleration in converging and converging–diverging nozzles under various operating conditions. Controlled abrasive blasting experiments were conducted to evaluate the effects of nozzle geometry and operating conditions on surface roughness.</p>
+              <p>The experimental setup included a schlieren imaging system developed to visualize compressible flow structures and a custom-built Velostat pressure sensor to characterize the spatial distribution of particle impacts. As an extension of this research, shock wave particle interactions were investigated using J-code, a Fortran-based numerical solver developed at the University of Michigan.</p>
                 <div class="resources">
                   <a href="#nozzle-paper">Journal manuscript <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                   <a href="#eru">ERU symposium <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
@@ -269,7 +267,7 @@
               <div>
                 <span class="eyebrow">Thermal modeling · Ph.D. dissertation</span>
                 <h3>Predicting thermal runaway in lithium-ion batteries</h3>
-                <p>I am developing a reduced-order model that uses numerical simulations of lithium-ion batteries to predict thermal runaway. The goal is to capture the onset of rapid self-heating with fewer model variables.</p>
+                <p> This research aims to develop a reduced-order model for simulating thermal runaway in lithium-ion batteries to better understand the fundamental mechanisms in a sing cell under extreme conditions. The key components of the cell are modeled to simplify the system, and their chemical reactions are modeled to identify the chemical paths. Numerical simulations for thermal runaway are conducted using a multi-phase diffuse interface model and adjoint-based data assimilation for parameter calibration. The goal is to enhance current modeling approaches and improve the prediction of thermal runaway events.</p>
               </div>
             </article>
             <article class="study" id="combustion-models">
@@ -277,11 +275,10 @@
               <div>
                 <span class="eyebrow">Data-driven modeling · Ongoing</span>
                 <h3>Forecasting combustion fields</h3>
-                <p>I am developing a neural network surrogate to predict one-dimensional combustion profiles. In a second project, I use a gated recurrent unit (GRU) network to forecast how two-dimensional combustion fields evolve over time.</p>
-              </div>
+              <p>The primary objective of this research is to develop a hybrid reduced-order model combining proper orthogonal decomposition (POD) and a gated recurrent unit (GRU) neural network to forecast the spatiotemporal evolution of pressure and temperature fields in two-dimensional combustion systems. The model is trained on an existing simulation dataset generated using the GEMS solver developed by Dr. Huang’s research group.</p>
+              <p>A related research effort focuses on developing a neural network surrogate model to predict one-dimensional combustion profiles.</p>              </div>
             </article>
           </div>
-          <p class="note">The nozzle figure shows simulated Mach numbers. The other images are conceptual illustrations.</p>
         </section>
 
         <!-- PUBLICATIONS -->
@@ -349,7 +346,9 @@
           </section>
           <section id="reviewing">
             <h3>Technical Reviewing</h3>
-            <p>I reviewed submissions for the 2026 International Mechanical Engineering Research Symposium and the 2025 ERU Symposium at the University of Moratuwa.</p>
+        <p><strong>2026</strong> – Reviewer for the <a href="https://uom.lk/mech/news_events/imers-2026-international-mechanical-engineering-research-symposium" target="_blank" rel="noopener">International Mechanical Engineering Research Symposium (iMERS 2026)</a>, University of Moratuwa, Sri Lanka.</p>
+
+        <p><strong>2025</strong> – Reviewer for the <a href="https://uom.lk/fm/banner/eru-symposium-2025" target="_blank" rel="noopener">Engineering Research Unit (ERU) Symposium 2025</a>, University of Moratuwa, Sri Lanka.</p>
           </section>
         </section>
         <!-- ENGINEERING PROJECTS -->
